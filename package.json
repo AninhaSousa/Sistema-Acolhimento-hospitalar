@@ -1,0 +1,13 @@
+{
+  "name": "hospital-system",
+  "version": "1.0.0",
+  "description": "Sistema hospitalar com padrões de projeto em Node.js e frontend simples",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.2"
+  }
+}
